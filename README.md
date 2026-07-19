@@ -103,7 +103,7 @@ Correr con **Kernel → Restart & Run All**, de principio a fin. Notas de tiempo
 | Regresión Logística + RUS | 0,720 | 0,710 | 0,659 | 0,650 |
 | **Random Forest + RUS** (referente del paper) | 0,718 | **0,717** | 0,656 | **0,656** |
 | Random Forest + IHT | 0,687 | 0,694 | 0,562 | 0,580 |
-| **XGBoost** (modelo propuesto) | **0,733** | sin referencia | **0,669** | sin referencia |
+| **XGBoost** (modelo propuesto) | **0,733** | No aplica | **0,669** | No aplica |
 
 Random Forest + RUS **prácticamente iguala** el AUC y G-Mean que el paper reporta como
 su mejor combinación. XGBoost, no evaluado por los autores, supera a todos los modelos
